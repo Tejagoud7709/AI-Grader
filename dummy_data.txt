@@ -1,0 +1,21 @@
+Dummy Data for Testing PDF Upload and Grading
+
+Question 1: What is the capital of France?
+Reference Answer: The capital of France is Paris.
+Student Answer: Paris is the capital of France.
+
+Question 2: Explain photosynthesis.
+Reference Answer: Photosynthesis is the process by which plants convert sunlight, carbon dioxide, and water into glucose and oxygen.
+Student Answer: Plants use sunlight to make food from CO2 and water, producing oxygen.
+
+Question 3: What is 2 + 2?
+Reference Answer: 2 + 2 equals 4.
+Student Answer: The sum of 2 and 2 is 4.
+
+Question 4: Describe the water cycle.
+Reference Answer: The water cycle involves evaporation, condensation, precipitation, and collection.
+Student Answer: Water evaporates, forms clouds, rains, and returns to earth.
+
+Question 5: Who wrote Romeo and Juliet?
+Reference Answer: William Shakespeare wrote Romeo and Juliet.
+Student Answer: Shakespeare wrote Romeo and Juliet.
